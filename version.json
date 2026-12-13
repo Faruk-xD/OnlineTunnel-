@@ -1,12 +1,11 @@
 {
-  "latestVersionCode": 59,
-  "latestVersionName": "1.5.13",
+  "latestVersionCode": 60,
+  "latestVersionName": "1.5.14",
   "forceUpdate": true,
-  "sizeLabel": "21 MB",
+  "sizeLabel": "22 MB",
   "changelog": [
-    "Fixed transparent see-through background on Edit/New Config screen",
-    "Moved Logs Copy and Delete icons to the very top-right corner of the app bar",
-    "Fixed darktunnel:// V2Ray WebSocket Non-TLS import (port 80 fallback, clean base64 decode, WS None TLS / WS TLS labels)"
+    "Added 7 built-in AMOLED wallpapers with thumbnail gallery picker in Settings (plus custom gallery wallpaper)",
+    "Decoupled VPN running timer from Up/Down KB traffic polling so the clock ticks independently every second"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
