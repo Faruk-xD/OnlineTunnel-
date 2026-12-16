@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 60,
-  "latestVersionName": "1.5.14",
+  "latestVersionCode": 71,
+  "latestVersionName": "1.5.25",
   "forceUpdate": true,
   "sizeLabel": "22 MB",
   "changelog": [
-    "Added 7 built-in AMOLED wallpapers with thumbnail gallery picker in Settings (plus custom gallery wallpaper)",
-    "Decoupled VPN running timer from Up/Down KB traffic polling so the clock ticks independently every second"
+    "Final v1.5.25: Enhanced native C integrity & tamper protection (OnlineDnsttEngine)",
+    "Distinct coded glass-cardboard styling for protected server profiles & automatic background sync"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
