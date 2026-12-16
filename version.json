@@ -4,8 +4,9 @@
   "forceUpdate": true,
   "sizeLabel": "22 MB",
   "changelog": [
-    "Final v1.5.25: Enhanced native C integrity & tamper protection (OnlineDnsttEngine)",
-    "Distinct coded glass-cardboard styling for protected server profiles & automatic background sync"
+    "Improved tunnel connection stability and faster response",
+    "Refreshed server card UI and smoother performance",
+    "General bug fixes and stability improvements"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
