@@ -1,12 +1,13 @@
 {
-  "latestVersionCode": 84,
-  "latestVersionName": "1.5.38",
+  "latestVersionCode": 85,
+  "latestVersionName": "1.5.39",
   "forceUpdate": true,
-  "sizeLabel": "22 MB",
+  "sizeLabel": "19 MB",
   "changelog": [
-    "Improved tunnel connection stability and faster response",
-    "Refreshed server card UI and smoother performance",
-    "General bug fixes and stability improvements"
+    "Improved background connection stability",
+    "Clearer status and configuration messages",
+    "Added background settings option in Settings",
+    "General bug fixes and performance improvements"
   ],
   "downloadUrl": "https://github.com/Farukvai56/OnlineTunnel-/releases/latest/download/OnlineTunnel-release.apk"
 }
