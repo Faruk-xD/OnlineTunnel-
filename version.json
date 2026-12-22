@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 95,
-  "latestVersionName": "1.5.49",
+  "latestVersionCode": 96,
+  "latestVersionName": "1.5.50",
   "forceUpdate": true,
   "sizeLabel": "22 MB",
   "changelog": [
-    "Improved cloud server sync reliability and speed",
-    "General stability and performance improvements",
-    "Minor UI and bug fixes"
+    "Fixed disconnect getting stuck and improved connection recovery",
+    "Added direct in-app update downloader and installer",
+    "Fixed notification sync and general stability improvements"
   ],
-  "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/releases/download/v1.5.49/OnlineTunnel-release.apk"
+  "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/releases/download/v1.5.50/OnlineTunnel-release.apk"
 }
