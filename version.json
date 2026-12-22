@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 96,
-  "latestVersionName": "1.5.50",
+  "latestVersionCode": 98,
+  "latestVersionName": "1.5.52",
   "forceUpdate": true,
   "sizeLabel": "22 MB",
   "changelog": [
-    "Fixed disconnect getting stuck and improved connection recovery",
-    "Added direct in-app update downloader and installer",
-    "Fixed notification sync and general stability improvements"
+    "Fixed local port conflict error on tunnel startup",
+    "Increased SSH, Xray, and tunnel buffer windows for better speed",
+    "Improved background stability when screen is turned off"
   ],
-  "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/releases/download/v1.5.50/OnlineTunnel-release.apk"
+  "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/releases/download/v1.5.52/OnlineTunnel-release.apk"
 }
