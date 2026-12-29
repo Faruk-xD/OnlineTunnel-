@@ -1,12 +1,13 @@
 {
-  "latestVersionCode": 98,
-  "latestVersionName": "1.5.52",
+  "latestVersionCode": 108,
+  "latestVersionName": "1.5.55",
   "forceUpdate": true,
-  "sizeLabel": "22 MB",
+  "sizeLabel": "19 MB",
   "changelog": [
-    "Fixed local port conflict error on tunnel startup",
-    "Increased SSH, Xray, and tunnel buffer windows for better speed",
-    "Improved background stability when screen is turned off"
+    "Upgraded SlowDNS engine with all 15 -qtype modes and multi-tunnel support",
+    "Added HTML Server Message colors and lock-mode custom HTML support",
+    "Fixed multi-HTTP proxy handshake (101 + 200 OK) and auto-disconnect on auth fail",
+    "High-window TCP/TUN buffer optimizations and smooth bottom-sheet App Settings"
   ],
-  "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/releases/download/v1.5.52/OnlineTunnel-release.apk"
+  "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/raw/main/OnlineTunnel-release.apk"
 }
