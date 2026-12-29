@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 108,
-  "latestVersionName": "1.5.55",
+  "latestVersionCode": 109,
+  "latestVersionName": "1.5.56",
   "forceUpdate": true,
   "sizeLabel": "19 MB",
   "changelog": [
-    "Upgraded SlowDNS engine with all 15 -qtype modes and multi-tunnel support",
-    "Added HTML Server Message colors and lock-mode custom HTML support",
-    "Fixed multi-HTTP proxy handshake (101 + 200 OK) and auto-disconnect on auth fail",
-    "High-window TCP/TUN buffer optimizations and smooth bottom-sheet App Settings"
+    "Added SSH Keep-Alive (20s) to prevent silent traffic stalls and NAT drops",
+    "Faster multi-target traffic stall detection & auto-reconnect (30s)",
+    "Fixed trailing Content-Length HTTP header draining for WebSocket SSH proxies",
+    "Upgraded SlowDNS (15 -qtype modes + multi-tunnel) and bottom-sheet App Settings"
   ],
   "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/raw/main/OnlineTunnel-release.apk"
 }
