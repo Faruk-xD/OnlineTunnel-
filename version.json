@@ -4,10 +4,10 @@
   "forceUpdate": true,
   "sizeLabel": "19 MB",
   "changelog": [
-    "Added native Rust socket window tuner (libotun_rust.so) for zero-GC speed & stability",
-    "Restored high-window (2048 KB) throughput without false idle disconnects",
-    "Added SSH Keep-Alive (20s) and trailing HTTP header draining",
-    "Upgraded SlowDNS (15 -qtype modes + multi-tunnel) and bottom-sheet App Settings"
+    "Faster connection speed and improved network stability",
+    "Smoother UI experience and redesigned App Settings",
+    "Enhanced background reliability with fewer drops",
+    "General bug fixes and security improvements"
   ],
   "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/raw/main/OnlineTunnel-release.apk"
 }
