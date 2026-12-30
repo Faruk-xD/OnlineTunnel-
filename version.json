@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 109,
-  "latestVersionName": "1.5.56",
+  "latestVersionCode": 113,
+  "latestVersionName": "1.5.60",
   "forceUpdate": true,
   "sizeLabel": "19 MB",
   "changelog": [
-    "Added SSH Keep-Alive (20s) to prevent silent traffic stalls and NAT drops",
-    "Faster multi-target traffic stall detection & auto-reconnect (30s)",
-    "Fixed trailing Content-Length HTTP header draining for WebSocket SSH proxies",
+    "Added native Rust socket window tuner (libotun_rust.so) for zero-GC speed & stability",
+    "Restored high-window (2048 KB) throughput without false idle disconnects",
+    "Added SSH Keep-Alive (20s) and trailing HTTP header draining",
     "Upgraded SlowDNS (15 -qtype modes + multi-tunnel) and bottom-sheet App Settings"
   ],
   "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/raw/main/OnlineTunnel-release.apk"
