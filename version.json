@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 133,
-  "latestVersionName": "1.5.80",
+  "latestVersionCode": 134,
+  "latestVersionName": "1.5.81",
   "forceUpdate": false,
   "sizeLabel": "19 MB",
   "changelog": [
-    "Android 7 to Android 17 support with faster SlowDNS QPS & SSH buffers",
-    "Enhanced screen-off wake handling for stable background tunnels",
-    "Redesigned Connect button, compact Logs, and interactive 3D Home globe",
-    "Switched config links to otun:// with full backward compatibility",
-    "High-contrast Light Mode, Dark Mode, and smooth bottom update sheet"
+    "Android 7 to Android 17 support with faster SlowDNS & SSH 1MB buffers",
+    "QYRIX-style screen-off wake lock for stable background tunnels",
+    "Fixed SSH SlowDNS traffic stalls and half-close deadlocks",
+    "Redesigned larger Connect button, Light/Dark contrast fixes & otun:// links",
+    "Smooth bottom update sheet, compact Logs, and interactive 3D Home globe"
   ],
-  "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/raw/main/OnlineTunnel-release.apk"
+  "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/releases/download/v1.5.81/OnlineTunnel-release.apk"
 }
