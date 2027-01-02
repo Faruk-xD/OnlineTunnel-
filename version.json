@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 134,
-  "latestVersionName": "1.5.81",
+  "latestVersionCode": 135,
+  "latestVersionName": "1.5.82",
   "forceUpdate": false,
   "sizeLabel": "19 MB",
   "changelog": [
-    "Faster and smoother connection speed across all protocols",
-    "Better stability when the screen is off",
-    "Improved overall responsiveness and reliability",
-    "Refined Connect button, Light/Dark mode polish & otun:// links",
-    "Cleaner Logs view, interactive 3D globe & smoother update panel"
+    "Faster and more reliable online server loading on all networks",
+    "Improved speed and stability across all protocols",
+    "Stronger app security and protection",
+    "One-time update download with instant Install button",
+    "Fixed notification and server message formatting issues"
   ],
   "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/raw/main/OnlineTunnel-release.apk"
 }
