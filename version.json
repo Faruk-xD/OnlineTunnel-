@@ -4,11 +4,11 @@
   "forceUpdate": false,
   "sizeLabel": "19 MB",
   "changelog": [
-    "Faster SlowDNS & SSH performance with upgraded 1MB tunnel buffers",
-    "Improved background stability while screen is off",
-    "Smoother traffic flow with reduced stalls and faster recovery",
-    "Refined Connect button, Light/Dark contrast fixes & otun:// links",
-    "Compact Logs view, interactive 3D globe & bottom update sheet"
+    "Faster and smoother connection speed across all protocols",
+    "Better stability when the screen is off",
+    "Improved overall responsiveness and reliability",
+    "Refined Connect button, Light/Dark mode polish & otun:// links",
+    "Cleaner Logs view, interactive 3D globe & smoother update panel"
   ],
   "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/raw/main/OnlineTunnel-release.apk"
 }
