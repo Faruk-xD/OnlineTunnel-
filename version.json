@@ -1,14 +1,14 @@
 {
-  "latestVersionCode": 135,
-  "latestVersionName": "1.5.82",
+  "latestVersionCode": 136,
+  "latestVersionName": "1.5.83",
   "forceUpdate": false,
   "sizeLabel": "19 MB",
   "changelog": [
-    "Faster and more reliable online server loading on all networks",
+    "Faster and more reliable in-app update downloads on all networks",
+    "Dark Mode set as default (switch to Light Mode anytime)",
+    "Faster and more reliable online server loading",
     "Improved speed and stability across all protocols",
-    "Stronger app security and protection",
-    "One-time update download with instant Install button",
-    "Fixed notification and server message formatting issues"
+    "One-time update download with instant Install button"
   ],
   "downloadUrl": "https://raw.githubusercontent.com/Faruk-xD/OnlineTunnel-/main/OnlineTunnel-release.apk"
 }
