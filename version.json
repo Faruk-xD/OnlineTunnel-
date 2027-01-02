@@ -5,9 +5,9 @@
   "sizeLabel": "19 MB",
   "changelog": [
     "Fixed server loading and update issues on more Android devices",
-    "Kept strong anti-capture and API security protection active",
     "Dark Mode set as default with easy Light Mode toggle",
-    "Improved speed, stability, and download reliability across all networks"
+    "Improved speed and stability across all protocols",
+    "Smoother and more reliable download experience on all networks"
   ],
   "downloadUrl": "https://raw.githubusercontent.com/Faruk-xD/OnlineTunnel-/main/OnlineTunnel-release.apk"
 }
