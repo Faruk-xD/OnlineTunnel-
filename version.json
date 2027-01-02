@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 137,
-  "latestVersionName": "1.5.84",
+  "latestVersionCode": 138,
+  "latestVersionName": "1.5.85",
   "forceUpdate": false,
   "sizeLabel": "19 MB",
   "changelog": [
-    "Fixed server loading and update issues on more Android devices",
+    "Fixed server loading issues on all supported Android devices",
     "Dark Mode set as default with easy Light Mode toggle",
     "Improved speed and stability across all protocols",
     "Smoother and more reliable download experience on all networks"
