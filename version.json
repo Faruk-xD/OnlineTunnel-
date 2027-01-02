@@ -1,13 +1,14 @@
 {
-  "latestVersionCode": 113,
-  "latestVersionName": "1.5.60",
-  "forceUpdate": true,
+  "latestVersionCode": 133,
+  "latestVersionName": "1.5.80",
+  "forceUpdate": false,
   "sizeLabel": "19 MB",
   "changelog": [
-    "Faster connection speed and improved network stability",
-    "Smoother UI experience and redesigned App Settings",
-    "Enhanced background reliability with fewer drops",
-    "General bug fixes and security improvements"
+    "Android 7 to Android 17 support with faster SlowDNS QPS & SSH buffers",
+    "Enhanced screen-off wake handling for stable background tunnels",
+    "Redesigned Connect button, compact Logs, and interactive 3D Home globe",
+    "Switched config links to otun:// with full backward compatibility",
+    "High-contrast Light Mode, Dark Mode, and smooth bottom update sheet"
   ],
   "downloadUrl": "https://github.com/Faruk-xD/OnlineTunnel-/raw/main/OnlineTunnel-release.apk"
 }
